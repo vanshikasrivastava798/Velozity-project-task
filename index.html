@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Velozity Project Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Timeline / Gantt View -->
+    <section>
+        <h2>Timeline / Gantt View</h2>
+        <div class="gantt-wrapper">
+            <div id="gantt-container" class="gantt-grid">
+                <!-- Today's line and task bars will be injected here -->
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- Custom Kanban Drag-and-Drop -->
+    <section>
+        <h2>Custom Drag-and-Drop (Kanban)</h2>
+        <div class="kanban-board">
+            <div class="column" id="todo" onpointerover="handlePointerOver(event)">
+                <h3>To Do</h3>
+                <div class="card" id="task-1" onpointerdown="startDrag(event)">Design UI</div>
+                <div class="card" id="task-2" onpointerdown="startDrag(event)">Code Logic</div>
+            </div>
+            <div class="column" id="done" onpointerover="handlePointerOver(event)">
+                <h3>Done</h3>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
